@@ -1,5 +1,14 @@
+// Vector2.h
 #ifndef VECTOR2_H
 #define VECTOR2_H
 
+class Vector2
+{
+    public:
+        double x;
+        double y;
+        Vector2();
+        Vector2(double x, double y); 
+};
 
-#endif 
+#endif // VECTOR2_H
