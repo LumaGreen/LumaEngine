@@ -4,10 +4,29 @@
 int main()
 {
     Vector2 a;
+    a.x = 1.0;
+    a.y = -1.0;
     Vector2 b(3.0, 4.0);
 
-    std::cout << "Vector a: " << "(" << a.x << "," << a.y << ")" << std::endl;
-    std::cout << "Vector b: " << "(" << b.x << "," << b.y << ")" << std::endl;
+    std::cout << "a = ";
+    a.display();
+
+    std::cout << "b = ";
+    b.display();
+
+    Vector2 c = a + b; // c = a.operator+(b)
+
+    std::cout << "c = ";
+    c.display();
+
+    a+=b;
+
+    std::cout << "a = ";
+    a.display();
+
+    Vector2 d = a + b;
+    a.display();
+    d.display();
 
     return 0;
 }
