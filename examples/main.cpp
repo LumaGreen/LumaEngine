@@ -16,16 +16,22 @@ int main()
 
     Vector2 c = a + b; // c = a.operator+(b)
 
-    std::cout << "c = ";
+    std::cout << "c = a + b = ";
     c.display();
 
-    a+=b;
+    a += b;
 
-    std::cout << "a = ";
+    std::cout << "a +=b = ";
     a.display();
 
-    Vector2 d = a + b;
-    a.display();
+    Vector2 d = a - b;
+
+    std::cout << "d = a - b = ";
+    d.display();
+
+    d -= a;
+
+    std::cout << "d -= a = ";
     d.display();
 
     return 0;
