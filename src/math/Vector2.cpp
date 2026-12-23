@@ -42,6 +42,12 @@ Vector2 Vector2::operator*(const double k)
     return Vector2(k * x, k * y);
 }
 
+Vector2 operator*(const double k, Vector2 &v)
+{
+    return Vector2(k * v.x, k * v.y);
+}
+
+
 Vector2 Vector2::operator/(const double k)
 {
     if (k == 0.0) throw std::invalid_argument("Division by zero");

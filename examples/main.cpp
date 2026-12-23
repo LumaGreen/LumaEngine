@@ -42,12 +42,12 @@ int main()
     std::cout << "d = -d :";
     d.display();
 
-    Vector2 e = d * 2.0;
+    Vector2 e =  2.0 * d;
 
     std::cout << "e = 2 * d : ";
     e.display();
 
-    Vector2 f = e / 0.0;
+    Vector2 f = e / 2.0;
     
     std::cout << "f = e / 2.0 : ";
     f.display();

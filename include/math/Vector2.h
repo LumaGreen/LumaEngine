@@ -25,4 +25,6 @@ class Vector2
         void display() const;
 };
 
+Vector2 operator*(const double k, Vector2 &v);
+
 #endif // VECTOR2_H
