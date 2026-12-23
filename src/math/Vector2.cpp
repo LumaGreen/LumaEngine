@@ -37,6 +37,22 @@ Vector2& Vector2::operator-=(const Vector2 &v)
     return *this;
 }
 
+double Vector2::magnitude() const
+{
+    return std::sqrt(x * x + y * y);
+}
+
+double Vector2::magnitudeSquared() const
+{
+    return x * x + y * y;
+}
+
+void Vector2::invert()
+{
+    x = -x;
+    y = -y;
+}
+
 void Vector2::display() const
 {
     std::cout << "(" << x << "," << y << ")" << "\n";

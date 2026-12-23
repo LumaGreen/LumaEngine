@@ -33,6 +33,14 @@ int main()
 
     std::cout << "d -= a = ";
     d.display();
+    
+    std::cout << "magnitude of d = " << d.magnitude() << std::endl;
+    std::cout << "magnitude squared of d = " << d.magnitudeSquared() << std::endl;
+
+    d.invert();
+    
+    std::cout << "d = -d :";
+    d.display();
 
     return 0;
 }
