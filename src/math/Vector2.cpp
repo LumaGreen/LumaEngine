@@ -37,6 +37,18 @@ Vector2& Vector2::operator-=(const Vector2 &v)
     return *this;
 }
 
+Vector2 Vector2::operator*(const double k)
+{
+    return Vector2(k * x, k * y);
+}
+
+Vector2 Vector2::operator/(const double k)
+{
+    if (k == 0.0) throw std::invalid_argument("Division by zero");
+    
+    return Vector2(x / k, y / k);
+}
+
 double Vector2::magnitude() const
 {
     return std::sqrt(x * x + y * y);
