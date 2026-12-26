@@ -59,5 +59,11 @@ int main()
     h.display();
     std::cout << "magnitude of h = " << h.magnitude() << std::endl;
 
+    bool gh = (g != h);
+    bool gg = (g != g);
+
+    std::cout << "g != h: " << gh << std::endl;
+    std::cout << "g != g: " << gg << std::endl;
+
     return 0;
 }

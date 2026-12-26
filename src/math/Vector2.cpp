@@ -15,17 +15,17 @@ Vector2::Vector2(double x, double y):
 
 
 // Arithmetic operators
-Vector2 Vector2::operator+(const Vector2 &v) const
+Vector2 Vector2::operator+(const Vector2& v) const
 {
     return Vector2(x + v.x, y + v.y);
 }
 
-Vector2 Vector2::operator-(const Vector2 &v) const
+Vector2 Vector2::operator-(const Vector2& v) const
 {
     return Vector2(x - v.x, y - v.y);
 }
 
-Vector2& Vector2::operator+=(const Vector2 &v)
+Vector2& Vector2::operator+=(const Vector2& v)
 {
     x += v.x;
     y += v.y;
@@ -33,7 +33,7 @@ Vector2& Vector2::operator+=(const Vector2 &v)
     return *this;
 }
 
-Vector2& Vector2::operator-=(const Vector2 &v)
+Vector2& Vector2::operator-=(const Vector2& v)
 {
     x -= v.x;
     y -= v.y;
@@ -46,7 +46,7 @@ Vector2 Vector2::operator*(const double k)
     return Vector2(k * x, k * y);
 }
 
-Vector2 operator*(const double k, Vector2 &v)
+Vector2 operator*(const double k, Vector2& v)
 {
     return Vector2(k * v.x, k * v.y);
 }
@@ -61,8 +61,15 @@ Vector2 Vector2::operator/(const double k)
 
 
 // Comparison operators
+bool Vector2::operator==(const Vector2& v) const
+{
+    return (x == v.x) && (y == v.y);
+}
 
-
+bool Vector2::operator!=(const Vector2& v) const
+{
+    return (x != v.x) || (y != v.y);
+}
 
 // Vector mathematics
 double Vector2::magnitude() const

@@ -14,15 +14,16 @@ class Vector2
         Vector2(double x, double y); 
         
         // Arithmetic operators
-        Vector2 operator+(const Vector2 &v) const;
-        Vector2 operator-(const Vector2 &v) const;
-        Vector2& operator+=(const Vector2 &v);
-        Vector2& operator-=(const Vector2 &v);
+        Vector2 operator+(const Vector2& v) const;
+        Vector2 operator-(const Vector2& v) const;
+        Vector2& operator+=(const Vector2& v);
+        Vector2& operator-=(const Vector2& v);
         Vector2 operator*(const double k);
         Vector2 operator/(const double k);
         
         // Comparison operators
-
+        bool operator==(const Vector2& v) const;
+        bool operator!=(const Vector2& v) const;
 
         // Vector mathematics
         double magnitude() const;
@@ -36,6 +37,6 @@ class Vector2
 };
 
 // Non-member operators
-Vector2 operator*(const double k, Vector2 &v);
+Vector2 operator*(const double k, Vector2& v);
 
 #endif // VECTOR2_H
