@@ -51,6 +51,13 @@ int main()
     
     std::cout << "f = e / 2.0 : ";
     f.display();
+    
+    Vector2 g = Vector2(2.0, 1.0);
+    g.normalize();
+    //g.display();
+    Vector2 h = g.normalized();
+    h.display();
+    std::cout << "magnitude of h = " << h.magnitude() << std::endl;
 
     return 0;
 }

@@ -1,5 +1,7 @@
 #include <iostream>
+#include <cmath>
 #include "math/Vector2.h"
+
 
 Vector2::Vector2():
     x(0.0), y(0.0)
@@ -63,6 +65,29 @@ double Vector2::magnitude() const
 double Vector2::magnitudeSquared() const
 {
     return x * x + y * y;
+}
+
+void Vector2::normalize()
+{
+    double mag = this->magnitude();
+    if (mag != 0)
+    {
+        x /= mag;
+        y /= mag;
+    }
+}
+
+Vector2 Vector2::normalized() const
+{
+    double mag = this->magnitude();
+    if (mag != 0)
+    {
+        return Vector2(x / mag, y / mag);
+    }
+    else
+    {
+        return *this; // 0 vector (Vector2(0,0))
+    }
 }
 
 void Vector2::invert()

@@ -2,8 +2,6 @@
 #ifndef VECTOR2_H
 #define VECTOR2_H
 
-#include <cmath>
-
 class Vector2
 {
     public:
@@ -21,6 +19,8 @@ class Vector2
         Vector2 operator/(const double k);
         double magnitude() const;
         double magnitudeSquared() const;
+        void normalize();           // normalize the vector 
+        Vector2 normalized() const; // return the normalization of the
         void invert();
         void display() const;
 };
