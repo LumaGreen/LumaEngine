@@ -2,7 +2,7 @@
 #include <cmath>
 #include "math/Vector2.h"
 
-
+// Constructors
 Vector2::Vector2():
     x(0.0), y(0.0)
 {    
@@ -13,6 +13,8 @@ Vector2::Vector2(double x, double y):
 {
 }
 
+
+// Arithmetic operators
 Vector2 Vector2::operator+(const Vector2 &v) const
 {
     return Vector2(x + v.x, y + v.y);
@@ -57,6 +59,12 @@ Vector2 Vector2::operator/(const double k)
     return Vector2(x / k, y / k);
 }
 
+
+// Comparison operators
+
+
+
+// Vector mathematics
 double Vector2::magnitude() const
 {
     return std::sqrt(x * x + y * y);
@@ -96,6 +104,8 @@ void Vector2::invert()
     y = -y;
 }
 
+
+// Utility functions
 void Vector2::display() const
 {
     std::cout << "(" << x << "," << y << ")" << "\n";
